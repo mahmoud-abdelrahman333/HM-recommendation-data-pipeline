@@ -744,20 +744,6 @@ _Add the actual recommendation output screenshot here._
 
 ---
 
-# Repository
-
-<div align="center">
-
-### Explore the Project
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub-hm--data--lake-181717?logo=github&logoColor=white)](https://github.com/mahmoud-abdelrahman333/hm-data-lake)
-
-[**github.com/mahmoud-abdelrahman333/hm-data-lake**](https://github.com/mahmoud-abdelrahman333/hm-data-lake)
-
-</div>
-
----
-
 # Dataset Disclaimer
 
 This project uses the **H&M Personalized Fashion Recommendations** dataset for educational and project-development purposes.
